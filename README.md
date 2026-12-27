@@ -55,11 +55,12 @@ The formula lexer, parser and evaluator, the eligibility rule engine, the likeli
 ## Repository layout
 
 ```
-docs/     Requirements and design documents
-src/      Django project source (Phase 1, in development)
-tests/    Unit and integration tests
-data/     Seed fixtures for institutions, formulas and closing merit
+README.md                                              This file
+SRS_Admission_Eligibility_and_Merit_Advisory_...docx   Software Requirements Specification
+SDD_Admission_Eligibility_and_Merit_Advisory_...docx   Software Design Document
 ```
+
+Source directories (`src/`, `tests/`, `data/`) are added as Phase 1 development begins.
 
 ## Author
 
